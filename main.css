@@ -1,16 +1,72 @@
 header {
     text-align: center;
-    background-color: red;
+    background-color: lightblue;
     color: white;
 }
-#Customfooter {
+
+#customfooter {
     text-align: center;
-    background-color: blue;
+    background-color: lightblue;
     color: black;
 }
-#First{
+
+#first {
     color: green;
 }
-.second{
+
+.second {
     color: orangered;
 }
+
+.element {
+    float: left;
+    margin-right: 20px;
+}
+
+.clearfix::after {
+    content: "";
+    display: table;
+    clear: both;
+}
+
+.skill {
+    width: 360px;
+    background-color: aqua;
+}
+
+.project-item {
+    width: 360px;
+    background-color: orangered;
+    float: left;
+    margin-right: 20px;
+    margin-bottom: 16px;
+    color: white;
+}
+@media (conditon) {
+    /* Based off some code here */
+
+}
+
+@media (max-width: 600px) {
+    body {
+        background-color: lightgreen;
+    }
+
+    .project-item {
+        background-color: purple;
+    }
+}
+
+/* @media (min-width: 650px) {
+    body {
+        background-color: pink;
+    }
+
+} */
+ /* this is for smth with two condtions*/
+@media (min-width: 650px) and (max-width: 700px){
+    body{
+        background-color: pink;
+    }
+}
+
