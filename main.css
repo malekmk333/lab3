@@ -41,6 +41,7 @@ header {
     margin-right: 20px;
     margin-bottom: 16px;
     color: white;
+    padding: 18px
 }
 @media (conditon) {
     /* Based off some code here */
@@ -70,3 +71,10 @@ header {
     }
 }
 
+/* TASK 2 */
+@media (max-width: 400px) {
+    .project-item{
+        width: 100px;
+
+    }
+}
